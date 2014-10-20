@@ -1,5 +1,5 @@
-`int main(){
-printf("%d");
-return 0;
-}`
+`int main(){`
+`printf("%d");`
+`return 0;`
+`}`
 
