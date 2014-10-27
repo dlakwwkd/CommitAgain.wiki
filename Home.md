@@ -3,4 +3,5 @@
 * [임무 배치도](https://github.com/dlakwwkd/CommitAgain/wiki/%EC%9E%84%EB%AC%B4-%EB%B0%B0%EC%B9%98%EB%8F%84)
 * [스터디 계획](https://github.com/dlakwwkd/CommitAgain/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B3%84%ED%9A%8D)
  * [1주차 스터디](https://github.com/dlakwwkd/CommitAgain/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+ * [2주차 스터디](https://github.com/dlakwwkd/CommitAgain/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 * [컨셉 기획서](https://github.com/dlakwwkd/CommitAgain/wiki/%EC%BB%A8%EC%85%89-%EA%B8%B0%ED%9A%8D%EC%84%9C)
